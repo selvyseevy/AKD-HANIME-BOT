@@ -85,4 +85,4 @@ NO_IMG = environ.get("NO_IMG", "")
 # =========================================================
 # 🌐 WEB APP
 # =========================================================
-WEB_APP_URL = environ.get("WEB_APP_URL", "")
+WEB_APP_URL = environ.get("WEB_APP_URL", "https://t.me/Akd_hanimee")
