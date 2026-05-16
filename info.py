@@ -12,25 +12,25 @@ def str_to_bool(val, default=False):
 # =========================================================
 # 🤖 BOT BASIC INFORMATION
 # =========================================================
-API_ID = int(environ.get("API_ID", "0"))
-API_HASH = environ.get("API_HASH", "")
-BOT_TOKEN = environ.get("BOT_TOKEN", "")
+API_ID = int(environ.get("API_ID", "30322849"))
+API_HASH = environ.get("API_HASH", "2a8d13c1d6ce82476411f003b6922e47")
+BOT_TOKEN = environ.get("BOT_TOKEN", "8645424443:AAGv7kRyt7A24NIGq7A9ltWCVR07L9XD5ek")
 PORT = int(environ.get("PORT", "8080"))
 TIMEZONE = environ.get("TIMEZONE", "Asia/Kolkata")
-OWNER_USERNAME = environ.get("OWNER_USERNAME", "BOT_OWNER26")
+OWNER_USERNAME = environ.get("OWNER_USERNAME", "its_tussu")
 
 # =========================================================
 # 💾 DATABASE CONFIGURATION
 # =========================================================
-DB_URL = environ.get("DATABASE_URI", "")
-DB_NAME = environ.get("DATABASE_NAME", "testing")
+DB_URL = environ.get("DATABASE_URI", "mongodb+srv://akdanimes_97:akdanimes_97@cluster0.5e3ojhb.mongodb.net/?appName=Cluster0")
+DB_NAME = environ.get("DATABASE_NAME", "Cluster0")
 
 # =========================================================
 # 📢 CHANNELS & ADMINS
 # =========================================================
 ADMINS = int(environ.get("ADMINS", "0"))
 
-LOG_CHANNEL = int(environ.get("LOG_CHANNEL", "0"))
+LOG_CHANNEL = int(environ.get("LOG_CHANNEL", "-1003907780405"))
 PREMIUM_LOGS = int(environ.get("PREMIUM_LOGS", "0"))
 VERIFIED_LOG = int(environ.get("VERIFIED_LOG", "0"))
 
